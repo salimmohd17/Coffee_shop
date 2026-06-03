@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/helpMenu"
+        android:title="Help"/>
+    <item
+        android:id="@+id/faqMenu"
+        android:title="FAQs"/>
+    <item
+        android:id="@+id/ordersMenu"
+        android:title="Orders"/>
+</menu>
